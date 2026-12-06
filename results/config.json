@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "quick_run": false,
+  "train_limit": 10000,
+  "validation_limit": 2000,
+  "test_limit": 2000,
+  "image_size": 96,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "patience": 5,
+  "optimizer": "Adam",
+  "loss": "binary_crossentropy",
+  "dataset": "1aurent/PatchCamelyon",
+  "split_strategy": "dataset-provided train/validation/test",
+  "streaming": true
+}

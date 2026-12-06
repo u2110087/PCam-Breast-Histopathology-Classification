@@ -1,0 +1,12 @@
+tensorflow>=2.16,<2.22
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+Pillow
+gradio
+datasets>=3.0
+huggingface_hub
+ipython
+psutil
